@@ -25,7 +25,7 @@ CursorFlow brings fluid movement and tactile feedback to your existing cursor th
 | **PRESS** | A short, springy compression on left-click with a natural rebound, adapted to each cursor shape. |
 | **GRIP** | A closed hand that appears when dragging supported windows or files, then smoothly releases. |
 
-## IMPORTANT
+## ANTIVIRUS
 ### Why might antivirus software flag CursorFlow?
 
 CursorFlow interacts directly with Windows to animate system cursors and provide smooth, responsive visual effects.
@@ -39,6 +39,8 @@ To achieve this, the application:
 Some antivirus programs may interpret these behaviors as suspicious because similar techniques are also used by certain types of malware.
 
 Additionally, CursorFlow is currently **not digitally signed**, which may trigger Microsoft SmartScreen warnings due to an unrecognized publisher or limited application reputation.
+
+I have submitted the program to Microsoft Security Intelligence for testing and to resolve the false positive detection. Currently, the file is under review (status: Pending). I will keep you updated once they finish the analysis and whitelist it.
 
 These factors can result in false-positive detections. However, any security warning should be reviewed carefully, and the application should only be downloaded from a trusted source.
 ## Get started
