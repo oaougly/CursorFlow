@@ -37,8 +37,12 @@ For the best experience, use a custom cursor theme rather than the default Windo
 
 CursorFlow preserves your selected theme instead of installing its own. Effects are designed to be suspended in fullscreen and borderless fullscreen windows. App-drawn, hidden or unsupported cursors may be skipped. Fullscreen detection and compatibility depend on the application.
 
-## Credits
+---
 
-- **Development:** ChatGPT 6.3 Astra.
-- **Original idea:** oaougly, sitting back, holding his belly and laughing while the robots do all the work.
-- **Repository & presentation:** dot, proudly handling the launch.
+<div align="center">
+
+**FULL VIBECODED**
+
+In collaboration with GPT-6.3 Astra & Dot.
+
+</div>
